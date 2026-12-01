@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佛光永續學院｜2026 三好AI創新應用競賽 作品說明書</title>
+<meta name="description" content="佛光永續數位創客團隊參賽作品「佛光永續學院」作品說明書：創作動機、作品特色、AI 運用、開發過程、三好四給實踐與操作說明。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">2026 三好AI創新應用競賽 · 作品說明書</p>
+    <h1>佛光永續學院</h1>
+    <p class="lead">讓學員在同一個平台完成學習、思考與行動，也讓管理者看得見成效、方便管理——從理解走向實踐。</p>
+    <dl class="meta">
+      <div><dt>組別</dt><dd>社會組（教師、行政人員、社會人士）：AI 數位應用實作類</dd></div>
+      <div><dt>團隊名稱</dt><dd>佛光永續數位創客</dd></div>
+      <div><dt>平台網址</dt><dd><a href="https://sdgs-action-platform-demo.vercel.app/" target="_blank" rel="noopener">sdgs-action-platform-demo.vercel.app ↗</a></dd></div>
+    </dl>
+  </div>
+  <svg class="hero-leaf" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 10C40 40 20 110 60 170c10 15 30 20 40 20 0-60 10-120 60-160-20 0-40 0-60-20z" fill="currentColor"/><path d="M100 190C100 130 110 80 150 40" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none"/></svg>
+</header>
+
+<div class="tabbar-wrap">
+  <div class="tabbar" role="tablist" aria-label="說明書章節">
+    <button role="tab" id="tab-info" aria-controls="p-info" data-tab="info">作品資訊</button>
+    <button role="tab" id="tab-s1" aria-controls="p-s1" data-tab="s1"><b>一</b>創作動機</button>
+    <button role="tab" id="tab-s2" aria-controls="p-s2" data-tab="s2"><b>二</b>內容與特色</button>
+    <button role="tab" id="tab-s3" aria-controls="p-s3" data-tab="s3"><b>三</b>AI 運用</button>
+    <button role="tab" id="tab-s4" aria-controls="p-s4" data-tab="s4"><b>四</b>開發過程</button>
+    <button role="tab" id="tab-s5" aria-controls="p-s5" data-tab="s5"><b>五</b>三好四給</button>
+    <button role="tab" id="tab-s6" aria-controls="p-s6" data-tab="s6"><b>六</b>應用與效益</button>
+    <button role="tab" id="tab-s7" aria-controls="p-s7" data-tab="s7"><b>七</b>結語</button>
+    <button role="tab" id="tab-s8" aria-controls="p-s8" data-tab="s8"><b>八</b>操作說明</button>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- 作品資訊 -->
+<section class="panel" role="tabpanel" id="p-info" aria-labelledby="tab-info">
+  <h2 class="sec-title"><span class="sec-no">00</span>作品資訊</h2>
+  <div class="info-grid">
+    <div class="card"><p class="label">組別</p><p class="value">●社會組（教師、行政人員、社會人士）：AI 數位應用實作類</p></div>
+    <div class="card"><p class="label">團隊名稱</p><p class="value">佛光永續數位創客</p></div>
+    <div class="card"><p class="label">參賽作品名稱</p><p class="value">佛光永續學院</p></div>
+  </div>
+  <div class="card disclose">
+    <h3>AI 工具使用揭露</h3>
+    <p>本作品開發過程遵循透明化與人類主導原則，各項生成式 AI 工具僅作為輔助提升效率之用，具體使用範圍與把關機制如下：</p>
+    <div class="disclose-grid">
+      <div><h4>系統規劃與架構設計</h4><p>使用 Google Gemini 與 OpenAI ChatGPT 進行前期需求梳理、功能規格定義，並輔助繪製系統架構與資料流向藍圖。</p></div>
+      <div><h4>程式開發與系統整合</h4><p>使用 OpenAI Codex 與 Anthropic Claude 協助撰寫單元模組程式碼、除錯、前後端 API 串接及自動化測試腳本。</p></div>
+      <div><h4>視覺與介面素材</h4><p>平台模組封面與功能插圖由生成式 AI 繪圖工具輔助產出，並經人工篩選、版面編排與視覺微調以符合介面一致性。</p></div>
+      <div><h4>人工審閱與品質把關</h4><p>所有經由 AI 輔助產出之程式碼、題庫內容與系統說明文字，皆經過開發人員逐一人工審查、安全性檢核與實機測試修訂後方才上線。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 一 -->
+<section class="panel" role="tabpanel" id="p-s1" aria-labelledby="tab-s1">
+  <h2 class="sec-title"><span class="sec-no">01</span>創作動機與欲解決之問題</h2>
+  <p class="prose">開發人員在參與自然永續培訓時，發現四個落差：</p>
+  <div class="gap-grid">
+    <div class="card gap"><span class="gap-no">1</span><h3>理解落差</h3><p>學員能列出目標編號，卻說不清楚行動「如何」產生影響。</p></div>
+    <div class="card gap"><span class="gap-no">2</span><h3>量化落差</h3><p>活動想計算碳足跡，卻缺少可用的係數與工具。</p></div>
+    <div class="card gap"><span class="gap-no">3</span><h3>管理落差</h3><p>課程簽到、學習、遊戲與成果紀錄散落在不同表單，學員要記多組帳號，管理者難以彙整評分。</p></div>
+    <div class="card gap"><span class="gap-no">4</span><h3>實踐落差</h3><p>辦活動時找蔬食餐廳、估算餐點份量、帶戶外生態課，也缺少隨手可用的小工具。</p></div>
+  </div>
+  <blockquote class="callout">因此打造「佛光永續學院」，讓學員在同一個平台完成學習、思考與行動，也讓管理者看得見成效、方便管理。</blockquote>
+</section>
+
+<!-- 二 -->
+<section class="panel" role="tabpanel" id="p-s2" aria-labelledby="tab-s2">
+  <h2 class="sec-title"><span class="sec-no">02</span>作品內容及主要特色</h2>
+  <p class="prose">平台分為「學員前台」與「管理者後台」（各功能說明與截圖詳見<a href="#s8" data-goto="s8">第八節</a>）。</p>
+  <div class="two-col">
+    <div class="card">
+      <h3>學員前台 <small>一次登入即可使用</small></h3>
+      <ul class="chips">
+        <li>課程登錄</li><li>NSP 數位學習</li><li>SDGs 配對遊戲</li><li>連動分析練習單</li><li>碳足跡盤查表</li>
+        <li class="chip-group">智慧工具箱
+          <ul><li>佛光永續島</li><li>森林生態觀察儀</li><li>蔬食餐廳情報站</li><li>臘八粥食材試算表</li></ul>
+        </li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>管理者後台 <small>集中管理</small></h3>
+      <ul class="chips"><li>名冊</li><li>課程</li><li>評分</li><li>題庫</li><li>開放資料</li></ul>
+    </div>
+  </div>
+  <h3 class="sub-title">主要特色</h3>
+  <div class="feat-grid">
+    <div class="card feat"><h4>理解到行動一條龍</h4><p>課程與遊戲建立知識，練習單訓練因果思考，碳盤查量化影響，智慧工具箱支援日常實踐。</p></div>
+    <div class="card feat"><h4>重視思考品質</h4><p>練習單內建「拉扯檢查」與送出前自我檢核，避免只填編號。</p></div>
+    <div class="card feat"><h4>資料可信且即時</h4><p>碳係數、蔬食餐廳串接政府開放資料與公開評鑑，標示來源與更新日期。</p></div>
+    <div class="card feat"><h4>安全與隱私</h4><p>單一登入、學年度分流、分級權限；系統檢視員只能唯讀，學員個資自動遮罩；金鑰只存於伺服器環境變數。</p></div>
+  </div>
+</section>
+
+<!-- 三 -->
+<section class="panel" role="tabpanel" id="p-s3" aria-labelledby="tab-s3">
+  <h2 class="sec-title"><span class="sec-no">03</span>AI 技術或 AI 工具運用方式</h2>
+  <div class="stack">
+    <div class="card row"><h3>AI 協作開發</h3><p>開發人員以自然語言與系統設計文件向生成式 AI 程式助理描述需求，由 AI 產出程式與修改說明，再由開發人員實測回饋、反覆修正；AI 也協助撰寫自動化測試、資料爬取清理與一鍵部署、程式碼審查以確保程式碼品質、壓力測試以確保系統承載能力。</p></div>
+    <div class="card row"><h3>AI 生成視覺素材</h3><p>模組封面與工具插圖由生成式 AI 繪圖產生，維持一致的立體綠色風格。</p></div>
+    <div class="card row"><h3>人機分工</h3><p>AI 負責加速產出；教學設計、題目內容、三好理念詮釋與上線決定皆由開發人員人工把關。</p></div>
+  </div>
+</section>
+
+<!-- 四 -->
+<section class="panel" role="tabpanel" id="p-s4" aria-labelledby="tab-s4">
+  <h2 class="sec-title"><span class="sec-no">04</span>作品製作或開發過程</h2>
+  <ol class="timeline">
+    <li><h3>需求盤點</h3><p>訪談授課老師。</p></li>
+    <li><h3>原型與模組化開發</h3><p>先完成練習單與評分，再加入課程登錄、碳盤查、數位學習、遊戲與智慧工具箱。</p></li>
+    <li><h3>資料串接</h3><p>環境部碳係數、交通部觀光署蔬食餐廳開放資料、綠．蔬食評鑑指南公開名單。</p></li>
+    <li><h3>自動化測試與瀏覽器實測</h3></li>
+    <li><h3>壓力測試與系統效能監控</h3></li>
+    <li><h3>雲端部署</h3><p>部署前自動掃描，防止金鑰外洩。</p></li>
+    <li><h3>持續優化</h3><p>依操作回饋持續優化介面。</p></li>
+  </ol>
+</section>
+
+<!-- 五 -->
+<section class="panel" role="tabpanel" id="p-s5" aria-labelledby="tab-s5">
+  <h2 class="sec-title"><span class="sec-no">05</span>如何展現「三好」、「四給」精神之融入與實踐</h2>
+  <div class="sanhao">
+    <div class="card hao"><span class="hao-mark">做</span><h3>做好事</h3><p>碳足跡盤查、蔬食推廣與連動承諾宣言，把善念化為可量化、可追蹤的行動。</p></div>
+    <div class="card hao"><span class="hao-mark">說</span><h3>說好話</h3><p>練習單要求說清楚影響機制，教師以具體回饋取代單純分數。</p></div>
+    <div class="card hao"><span class="hao-mark">存</span><h3>存好心</h3><p>「拉扯檢查」引導學員關照可能被遺漏的人；個資遮罩與權限分級守護學員。</p></div>
+  </div>
+  <h3 class="sub-title">四給</h3>
+  <div class="sigei">
+    <div class="card"><h4>給人信心</h4><p>島章、證書與英雄榜。</p></div>
+    <div class="card"><h4>給人歡喜</h4><p>3D 島嶼與遊戲。</p></div>
+    <div class="card"><h4>給人希望</h4><p>可檢核的改善承諾。</p></div>
+    <div class="card"><h4>給人方便</h4><p>單一登入、線上簽到請假、Word 匯出與 LINE 採買清單。</p></div>
+  </div>
+</section>
+
+<!-- 六 -->
+<section class="panel" role="tabpanel" id="p-s6" aria-labelledby="tab-s6">
+  <h2 class="sec-title"><span class="sec-no">06</span>作品實際應用方式或預期效益</h2>
+  <div class="card"><h3>實際應用</h3><p>平台已上線實際使用，適用於社團分會、童軍團、學校與社區課程的課前規劃、課堂練習與成果檢核。</p></div>
+  <div class="two-col">
+    <div class="card"><h3>學員端效益</h3><p>預期學員能從「列出編號」進步到「說明影響與因果」，以碳盤查找出最有感的減碳切入點。</p></div>
+    <div class="card"><h3>管理端效益</h3><p>以集中名冊、評分與統計減少紙本作業，並依題庫與分類維護快速複製到不同單位與學年度。</p></div>
+  </div>
+</section>
+
+<!-- 七 -->
+<section class="panel" role="tabpanel" id="p-s7" aria-labelledby="tab-s7">
+  <h2 class="sec-title"><span class="sec-no">07</span>結語</h2>
+  <blockquote class="closing">
+    <p>永續是一念善心化為日常行動的過程。</p>
+    <p>我們借助 AI 縮短開發時間，把心力放在教學設計與使用體驗，讓每位學員都能在佛光永續學院「從理解走向實踐」。</p>
+  </blockquote>
+</section>
+
+<!-- 八 -->
+<section class="panel" role="tabpanel" id="p-s8" aria-labelledby="tab-s8">
+  <h2 class="sec-title"><span class="sec-no">08</span>作品操作、觀看或使用說明</h2>
+  <div class="card url-card">
+    <div><p class="label">網址</p><p class="value"><a href="https://sdgs-action-platform-demo.vercel.app/" target="_blank" rel="noopener">https://sdgs-action-platform-demo.vercel.app/ ↗</a></p></div>
+    <p class="note">建議使用 Chrome 或 Edge 最新版。</p>
+  </div>
+
+  <div class="subtabs" role="tablist" aria-label="操作說明分類">
+    <button role="tab" id="st-stu" aria-controls="sp-stu" data-sub="stu" aria-selected="true">（一）學員前台</button>
+    <button role="tab" id="st-adm" aria-controls="sp-adm" data-sub="adm" aria-selected="false">（二）管理者後台</button>
+  </div>
+
+  <div class="subpanel" role="tabpanel" id="sp-stu" aria-labelledby="st-stu">
+    <div class="login-box">
+      <table class="cred"><tbody><tr><th scope="row">學年度</th><td>2026</td></tr><tr><th scope="row">學員帳號</th><td><code>kyshen@mail.fgu.edu.tw</code><button type="button" class="copy" data-copy="kyshen@mail.fgu.edu.tw" aria-label="複製學員帳號">複製</button></td></tr><tr><th scope="row">學員密碼</th><td><code>03987100011830</code><button type="button" class="copy" data-copy="03987100011830" aria-label="複製學員密碼">複製</button></td></tr></tbody></table>
+      <p class="howto"><b>操作方式：</b>按右上角「登入／切換帳號」，選擇學年度並輸入學員帳號、密碼登入後，點選上方選單使用各功能。</p>
+    </div>
+    
+      <div class="feature-layout">
+        <nav class="feature-nav" aria-label="功能清單"><ol><li><a href="#stu-0" class="fnav" data-target="stu-0"><span class="fnum">0</span><span>學員登入</span></a></li><li><a href="#stu-1" class="fnav" data-target="stu-1"><span class="fnum">1</span><span>課程登錄</span></a></li><li><a href="#stu-2" class="fnav" data-target="stu-2"><span class="fnum">2</span><span>NSP數位學習</span></a></li><li><a href="#stu-3" class="fnav" data-target="stu-3"><span class="fnum">3</span><span>SDGs配對遊戲</span></a></li><li><a href="#stu-4" class="fnav" data-target="stu-4"><span class="fnum">4</span><span>連動分析練習單</span></a></li><li><a href="#stu-5" class="fnav" data-target="stu-5"><span class="fnum">5</span><span>碳足跡盤查表</span></a></li><li><a href="#stu-6" class="fnav" data-target="stu-6"><span class="fnum">6</span><span>智慧工具箱</span></a></li><li><a href="#stu-6-1" class="fnav sub" data-target="stu-6-1"><span class="fnum">6-1</span><span>佛光永續島</span></a></li><li><a href="#stu-6-2" class="fnav sub" data-target="stu-6-2"><span class="fnum">6-2</span><span>森林生態觀察儀</span></a></li><li><a href="#stu-6-3" class="fnav sub" data-target="stu-6-3"><span class="fnum">6-3</span><span>蔬食餐廳情報站</span></a></li><li><a href="#stu-6-4" class="fnav sub" data-target="stu-6-4"><span class="fnum">6-4</span><span>臘八粥食材試算表</span></a></li></ol></nav>
+        <div class="feature-list">
+        <article class="feature" id="stu-0">
+          <div class="feature-text">
+            <span class="badge">0</span>
+            <h4>學員登入</h4>
+            <p>於首頁按「登入／切換帳號」，再點「學員登入」，輸入學員帳號與密碼後按「登入系統」。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot01.jpg" aria-label="放大檢視「學員登入」截圖">
+              <img src="assets/img/shot01.jpg" alt="學員登入 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-1">
+          <div class="feature-text">
+            <span class="badge">1</span>
+            <h4>課程登錄</h4>
+            <p>顯示每堂課的日期、時間與簽到時段，於時段內線上簽到；不克出席填寫事由請假，課後可登錄補課，或看完「NSP數位學習」對應課程影片自動完成補課。畫面上方統計已簽到、已請假、已補課與未出席堂數。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot02.jpg" aria-label="放大檢視「課程登錄」截圖">
+              <img src="assets/img/shot02.jpg" alt="課程登錄 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-2">
+          <div class="feature-text">
+            <span class="badge">2</span>
+            <h4>NSP數位學習</h4>
+            <p>列出本學年度線上課程，顯示總堂數、已學習、待學習與學習進度；可依課程名稱、講師、分類搜尋與收藏，觀看影片自動記錄進度。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot03.jpg" aria-label="放大檢視「NSP數位學習」截圖">
+              <img src="assets/img/shot03.jpg" alt="NSP數位學習 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-3">
+          <div class="feature-text">
+            <span class="badge">3</span>
+            <h4>SDGs配對遊戲</h4>
+            <p>17項目標×169項細項配對挑戰，提供：生活情境入門、標準細項配對、翻牌記憶速速看與169細項極限闖關的四種模式，並有學習手冊與即時排行。（配對遊戲為獨立網站，可免登入遊玩。）</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot04.jpg" aria-label="放大檢視「SDGs配對遊戲」截圖">
+              <img src="assets/img/shot04.jpg" alt="SDGs配對遊戲 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-4">
+          <div class="feature-text">
+            <span class="badge">4</span>
+            <h4>連動分析練習單</h4>
+            <p>以七個步驟從一項中心行動出發，完成放射型分析、拉扯檢查、因果鏈分析與連動承諾宣言；可存草稿、正式提交與查看歷史練習單。上方附17目標169細項速查表、SDGs地球保衛戰與保衛英雄榜。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot05.jpg" aria-label="放大檢視「連動分析練習單」截圖">
+              <img src="assets/img/shot05.jpg" alt="連動分析練習單 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-5">
+          <div class="feature-text">
+            <span class="badge">5</span>
+            <h4>碳足跡盤查表</h4>
+            <p>填寫活動日期與名稱後，逐列依「四大類別→大類別→碳係數」選擇，係數數值與單位自動帶入，輸入數量即算出碳排放量；可存草稿、正式提交與查看歷史盤查表。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot06.jpg" aria-label="放大檢視「碳足跡盤查表」截圖">
+              <img src="assets/img/shot06.jpg" alt="碳足跡盤查表 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-6">
+          <div class="feature-text">
+            <span class="badge">6</span>
+            <h4>智慧工具箱</h4>
+            <p>集中四項延伸學習工具，點「進入智慧工具」開啟；每項工具內都有「← 返回智慧工具箱」按鈕。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot07.jpg" aria-label="放大檢視「智慧工具箱」截圖">
+              <img src="assets/img/shot07.jpg" alt="智慧工具箱 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-6-1">
+          <div class="feature-text">
+            <span class="badge">6-1</span>
+            <h4>佛光永續島</h4>
+            <p>創建3D群島，可拖曳旋轉與縮放；拜訪四座主題島並與居民對話、取得提示、完成三題挑戰獲得島章，集滿四枚島章後挑戰中央最終題取得學習證書。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot08.jpg" aria-label="放大檢視「佛光永續島」截圖">
+              <img src="assets/img/shot08.jpg" alt="佛光永續島 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-6-2">
+          <div class="feature-text">
+            <span class="badge">6-2</span>
+            <h4>森林生態觀察儀</h4>
+            <p>3D森林垂直分層、螢火蟲與森众茶、守護挑戰、植物圖鑑、SDGs配對與實地觀察單；觀察單填寫完整且探索度達 60% 才能送出成果證書；透過活動影音串聯集體共創影像與AI創作配樂，真實紀錄學員走入步雲逵步道的生態探索與森林復育歷程，喚起大眾守護土地的行動。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot09.jpg" aria-label="放大檢視「森林生態觀察儀」截圖">
+              <img src="assets/img/shot09.jpg" alt="森林生態觀察儀 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-6-3">
+          <div class="feature-text">
+            <span class="badge">6-3</span>
+            <h4>蔬食餐廳情報站</h4>
+            <p>分為「綠．蔬食評鑑餐廳」與「全台蔬食餐廳」兩個頁籤，可依星級、店名、類別、縣市、地區、地址、電話等條件複合查詢，作為活動聚餐參考。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot10.jpg" aria-label="放大檢視「蔬食餐廳情報站」截圖">
+              <img src="assets/img/shot10.jpg" alt="蔬食餐廳情報站 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="stu-6-4">
+          <div class="feature-text">
+            <span class="badge">6-4</span>
+            <h4>臘八粥食材試算表</h4>
+            <p>輸入供應人數或鍋具水量，雙向換算16項食材份量；可切換公制與家用量杯、勾選備料、一鍵複製LINE採買清單，並依六階段SOP計時烹煮。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot11.jpg" aria-label="放大檢視「臘八粥食材試算表」截圖">
+              <img src="assets/img/shot11.jpg" alt="臘八粥食材試算表 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article></div>
+      </div>
+  </div>
+
+  <div class="subpanel" role="tabpanel" id="sp-adm" aria-labelledby="st-adm" hidden>
+    <div class="login-box">
+      <table class="cred"><tbody><tr><th scope="row">管理者帳號</th><td><code>library@mail.fgu.edu.tw</code><button type="button" class="copy" data-copy="library@mail.fgu.edu.tw" aria-label="複製管理者帳號">複製</button></td></tr><tr><th scope="row">管理者密碼</th><td><code>039871000</code><button type="button" class="copy" data-copy="039871000" aria-label="複製管理者密碼">複製</button></td></tr><tr><th scope="row">權限</th><td>系統檢視員（唯讀，學員個資自動遮罩）</td></tr></tbody></table>
+      <p class="howto"><b>操作方式：</b>以管理者帳號登入後點選「管理後台」，在功能按鈕間切換。</p>
+    </div>
+    
+      <div class="feature-layout">
+        <nav class="feature-nav" aria-label="功能清單"><ol><li><a href="#adm-0" class="fnav" data-target="adm-0"><span class="fnum">0</span><span>管理員登入</span></a></li><li><a href="#adm-1" class="fnav" data-target="adm-1"><span class="fnum">1</span><span>儀錶板</span></a></li><li><a href="#adm-2" class="fnav" data-target="adm-2"><span class="fnum">2</span><span>管理員</span></a></li><li><a href="#adm-3" class="fnav" data-target="adm-3"><span class="fnum">3</span><span>學員</span></a></li><li><a href="#adm-4" class="fnav" data-target="adm-4"><span class="fnum">4</span><span>課程登錄</span></a></li><li><a href="#adm-5" class="fnav" data-target="adm-5"><span class="fnum">5</span><span>連動分析練習單(分類)</span></a></li><li><a href="#adm-6" class="fnav" data-target="adm-6"><span class="fnum">6</span><span>連動分析練習單(評分)</span></a></li><li><a href="#adm-7" class="fnav" data-target="adm-7"><span class="fnum">7</span><span>碳足跡盤查表(係數)</span></a></li><li><a href="#adm-8" class="fnav" data-target="adm-8"><span class="fnum">8</span><span>碳足跡盤查表(評分)</span></a></li><li><a href="#adm-9" class="fnav" data-target="adm-9"><span class="fnum">9</span><span>課程管理</span></a></li><li><a href="#adm-10" class="fnav" data-target="adm-10"><span class="fnum">10</span><span>課程分類管理</span></a></li><li><a href="#adm-11" class="fnav" data-target="adm-11"><span class="fnum">11</span><span>課程教材分類管理</span></a></li><li><a href="#adm-12" class="fnav" data-target="adm-12"><span class="fnum">12</span><span>課程講師管理</span></a></li><li><a href="#adm-13" class="fnav" data-target="adm-13"><span class="fnum">13</span><span>SDGs配對遊戲</span></a></li><li><a href="#adm-14" class="fnav" data-target="adm-14"><span class="fnum">14</span><span>SDGs地球保衛戰</span></a></li><li><a href="#adm-15" class="fnav" data-target="adm-15"><span class="fnum">15</span><span>森林生態觀察儀</span></a></li><li><a href="#adm-16" class="fnav" data-target="adm-16"><span class="fnum">16</span><span>蔬食餐廳情報站</span></a></li></ol></nav>
+        <div class="feature-list">
+        <article class="feature" id="adm-0">
+          <div class="feature-text">
+            <span class="badge">0</span>
+            <h4>管理員登入</h4>
+            <p>於首頁按「登入／切換帳號」，再點「管理員登入」，輸入管理者帳號與密碼後按「登入系統」。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot12.jpg" aria-label="放大檢視「管理員登入」截圖">
+              <img src="assets/img/shot12.jpg" alt="管理員登入 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-1">
+          <div class="feature-text">
+            <span class="badge">1</span>
+            <h4>儀錶板</h4>
+            <p>可切換學年度，統計註冊學員、練習單提交、地球保衛戰人次與最高分，並以雷達圖、圓餅圖呈現17項目標與中心行動的選擇比例。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot13.jpg" aria-label="放大檢視「儀錶板」截圖">
+              <img src="assets/img/shot13.jpg" alt="儀錶板 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-2">
+          <div class="feature-text">
+            <span class="badge">2</span>
+            <h4>管理員</h4>
+            <p>維護管理者帳號、單位與權限角色（系統管理員／系統檢視員），可搜尋、新增、匯入與匯出名單。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot14.jpg" aria-label="放大檢視「管理員」截圖">
+              <img src="assets/img/shot14.jpg" alt="管理員 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-3">
+          <div class="feature-text">
+            <span class="badge">3</span>
+            <h4>學員</h4>
+            <p>本學年度學員名冊，可搜尋、新增、匯入匯出，並進入個別學員的課程登錄或代為補登錄；系統檢視員看到的個資會自動遮罩。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot15.jpg" aria-label="放大檢視「學員」截圖">
+              <img src="assets/img/shot15.jpg" alt="學員 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-4">
+          <div class="feature-text">
+            <span class="badge">4</span>
+            <h4>課程登錄</h4>
+            <p>維護課程清單與簽到時段，顯示每堂課的簽到、請假、補課人數；可查看各堂名冊、匯出資料，並以Excel匯入課程。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot16.jpg" aria-label="放大檢視「課程登錄」截圖">
+              <img src="assets/img/shot16.jpg" alt="課程登錄 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-5">
+          <div class="feature-text">
+            <span class="badge">5</span>
+            <h4>連動分析練習單(分類)</h4>
+            <p>維護主題類別與中心行動分類，設定各分類的活動內容與填寫指引。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot17.jpg" aria-label="放大檢視「連動分析練習單(分類)」截圖">
+              <img src="assets/img/shot17.jpg" alt="連動分析練習單(分類) 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-6">
+          <div class="feature-text">
+            <span class="badge">6</span>
+            <h4>連動分析練習單(評分)</h4>
+            <p>列出學員練習單的單位、中心行動、活動日期與狀態，可檢視詳情、評分、匯出Word連動分析練習單。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot18.jpg" aria-label="放大檢視「連動分析練習單(評分)」截圖">
+              <img src="assets/img/shot18.jpg" alt="連動分析練習單(評分) 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-7">
+          <div class="feature-text">
+            <span class="badge">7</span>
+            <h4>碳足跡盤查表(係數)</h4>
+            <p>串接環境部碳足跡排放係數，可批次下載並顯示更新日期，依四大類別、大類別與關鍵字查詢係數。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot19.jpg" aria-label="放大檢視「碳足跡盤查表(係數)」截圖">
+              <img src="assets/img/shot19.jpg" alt="碳足跡盤查表(係數) 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-8">
+          <div class="feature-text">
+            <span class="badge">8</span>
+            <h4>碳足跡盤查表(評分)</h4>
+            <p>依狀態與關鍵字查詢學員盤查表，檢視總碳排放量並評分；另可維護盤查表的活動階段。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot20.jpg" aria-label="放大檢視「碳足跡盤查表(評分)」截圖">
+              <img src="assets/img/shot20.jpg" alt="碳足跡盤查表(評分) 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-9">
+          <div class="feature-text">
+            <span class="badge">9</span>
+            <h4>課程管理</h4>
+            <p>NSP數位學習課程的新增、發布與預覽，管理補課名單，並記錄建立與修改資訊。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot21.jpg" aria-label="放大檢視「課程管理」截圖">
+              <img src="assets/img/shot21.jpg" alt="課程管理 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-10">
+          <div class="feature-text">
+            <span class="badge">10</span>
+            <h4>課程分類管理</h4>
+            <p>維護NSP課程分類，供前台搜尋與篩選使用。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot22.jpg" aria-label="放大檢視「課程分類管理」截圖">
+              <img src="assets/img/shot22.jpg" alt="課程分類管理 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-11">
+          <div class="feature-text">
+            <span class="badge">11</span>
+            <h4>課程教材分類管理</h4>
+            <p>維護講義、作業、參考資料等教材分類。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot23.jpg" aria-label="放大檢視「課程教材分類管理」截圖">
+              <img src="assets/img/shot23.jpg" alt="課程教材分類管理 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-12">
+          <div class="feature-text">
+            <span class="badge">12</span>
+            <h4>課程講師管理</h4>
+            <p>維護講師名稱與電子郵件，並記錄建立與修改資訊。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot24.jpg" aria-label="放大檢視「課程講師管理」截圖">
+              <img src="assets/img/shot24.jpg" alt="課程講師管理 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-13">
+          <div class="feature-text">
+            <span class="badge">13</span>
+            <h4>SDGs配對遊戲</h4>
+            <p>數據分析儀表板呈現挑戰人數、累積對戰次數、平均得分、答對率、最常配錯細項與模式分布；另有挑戰紀錄、169細項指標維護與系統參數設定。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot25.jpg" aria-label="放大檢視「SDGs配對遊戲」截圖">
+              <img src="assets/img/shot25.jpg" alt="SDGs配對遊戲 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-14">
+          <div class="feature-text">
+            <span class="badge">14</span>
+            <h4>SDGs地球保衛戰</h4>
+            <p>設定遊戲倒數秒數、卡片閃過時間/節奏、起始生命愛心數、擊退危機怪獸得分、誤打守護精靈扣分及彩虹永續金星的分數等參數。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot26.jpg" aria-label="放大檢視「SDGs地球保衛戰」截圖">
+              <img src="assets/img/shot26.jpg" alt="SDGs地球保衛戰 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-15">
+          <div class="feature-text">
+            <span class="badge">15</span>
+            <h4>森林生態觀察儀</h4>
+            <p>維護守護挑戰、植物圖鑑、SDGs配對的題庫，並檢視學員送出的實地觀察單。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot27.jpg" aria-label="放大檢視「森林生態觀察儀」截圖">
+              <img src="assets/img/shot27.jpg" alt="森林生態觀察儀 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article>
+        <article class="feature" id="adm-16">
+          <div class="feature-text">
+            <span class="badge">16</span>
+            <h4>蔬食餐廳情報站</h4>
+            <p>「綠．蔬食評鑑餐廳」與「全台蔬食餐廳」資料可批次下載並顯示更新日期，支援多條件複合查詢。</p>
+          </div>
+          <figure class="shot">
+            <button type="button" class="shot-btn" data-full="assets/img/shot28.jpg" aria-label="放大檢視「蔬食餐廳情報站」截圖">
+              <img src="assets/img/shot28.jpg" alt="蔬食餐廳情報站 畫面截圖" loading="lazy">
+              <span class="zoom-hint">點擊放大</span>
+            </button>
+          </figure>
+        </article></div>
+      </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>佛光永續數位創客 · 佛光永續學院 · 2026 三好AI創新應用競賽 作品說明書</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="截圖放大檢視">
+  <button type="button" class="lb-close" aria-label="關閉">×</button>
+  <div class="lb-scroll"><img alt=""></div>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
