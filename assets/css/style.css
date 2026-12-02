@@ -240,6 +240,8 @@ img, video, iframe { max-width: 100%; }
 
 @media (max-width: 960px) {
   .tabbar { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent); }
+  .feature-layout { display: block; }
+  .feature-nav { margin-bottom: 18px; }
   .feature-nav { position: sticky; top: var(--tabbar-h, 50px); z-index: 15; max-height: none; overflow-x: auto; overflow-y: hidden; padding: 8px; border-radius: 12px; box-shadow: 0 6px 16px rgba(15, 61, 46, .10); scrollbar-width: none; }
   .feature-nav::-webkit-scrollbar { display: none; }
   .feature-nav ol { display: flex; flex-wrap: nowrap; gap: 6px; }
