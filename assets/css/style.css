@@ -225,3 +225,62 @@ p, li, td, dd, .prose, .lead, .value, .callout, .feature-text p, .disclose-grid 
 .tabbar button, .fnav, .chips li, .chips .chip-group li, .copy, .cred th, .cred td, .cred code { font-weight: 400; }
 .cred th { font-weight: 700; }
 .eyebrow, .meta dt, small, .card small, .note, .zoom-hint, .footer, .footer * { font-weight: 300; }
+
+/* ===== 2026-12-02 響應式網頁（桌機／平板／手機） ===== */
+html, body { overflow-x: clip; }
+img, video, iframe { max-width: 100%; }
+.info-grid, .disclose-grid, .sanhao { grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+.gap-grid, .feat-grid, .sigei { grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+.two-col { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.tabbar { scrollbar-width: none; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+.tabbar::-webkit-scrollbar { display: none; }
+.tabbar button { scroll-snap-align: center; white-space: nowrap; min-height: 48px; }
+.cred th, .cred td { overflow-wrap: anywhere; }
+.feature-nav { scrollbar-width: thin; }
+
+@media (max-width: 960px) {
+  .tabbar { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent); }
+  .feature-nav { position: sticky; top: var(--tabbar-h, 50px); z-index: 15; max-height: none; overflow-x: auto; overflow-y: hidden; padding: 8px; border-radius: 12px; box-shadow: 0 6px 16px rgba(15, 61, 46, .10); scrollbar-width: none; }
+  .feature-nav::-webkit-scrollbar { display: none; }
+  .feature-nav ol { display: flex; flex-wrap: nowrap; gap: 6px; }
+  .fnav, .fnav.sub { white-space: nowrap; padding: 6px 12px; border-radius: 999px; background: var(--green-50); }
+  .fnav.active { background: var(--green-700); color: #fff; }
+  .fnav.active .fnum { color: #f3e3a6; }
+  .feature { scroll-margin-top: calc(var(--tabbar-h, 50px) + 76px); }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 15px; }
+  .hero-inner { padding: 34px 18px 28px; }
+  .hero h1 { letter-spacing: .04em; }
+  .eyebrow { font-size: 12px; letter-spacing: .06em; }
+  .lead { font-size: 16px; margin: 12px 0 22px; }
+  .meta { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .hero-leaf { width: 200px; height: 200px; right: -50px; bottom: -50px; }
+  .tabbar { padding: 0 8px; }
+  .tabbar button { padding-left: 10px; padding-right: 10px; font-size: 14px; }
+  .sec-title { flex-wrap: wrap; gap: 6px 12px; margin-bottom: 18px; }
+  .sub-title { font-size: 18px; margin-top: 28px; }
+  .card { padding: 18px; }
+  .prose { font-size: 16px; }
+  .callout { padding: 16px 18px; font-size: 16px; }
+  .timeline li { padding-left: 52px; }
+  .feature { padding: 16px; gap: 14px; }
+  .feature-text h4 { font-size: 18px; }
+  .shot-btn { max-height: 320px; }
+  .login-box { padding: 16px; }
+  .subtabs { display: flex; width: 100%; }
+  .subtabs button { flex: 1 1 0; padding: 8px 10px; }
+  .cred th { width: 84px; white-space: normal; }
+  .cred th, .cred td { padding: 8px 6px; font-size: 14px; }
+  .copy { margin: 4px 0 0; }
+  .closing { padding: 28px 18px; }
+  .closing p { line-height: 1.8; }
+  .lb-scroll { padding: 60px 8px 16px; }
+  .lb-close { top: 8px; right: 8px; }
+  .footer { padding: 22px 16px; }
+}
+@media (max-width: 380px) {
+  .hero h1 { font-size: 32px; }
+  .chips li { font-size: 13px; padding: 3px 10px; }
+}

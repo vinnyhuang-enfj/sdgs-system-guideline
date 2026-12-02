@@ -84,7 +84,15 @@
         if (!en.isIntersecting) return;
         var id = en.target.id;
         var nav = en.target.closest('.feature-layout').querySelectorAll('.fnav');
-        nav.forEach(function (a) { a.classList.toggle('active', a.dataset.target === id); });
+        nav.forEach(function (a) {
+          var on = a.dataset.target === id;
+          a.classList.toggle('active', on);
+          /* 手機／平板：橫向捲動的功能列自動把目前項目捲進可視範圍 */
+          var box = a.closest('.feature-nav');
+          if (on && box && box.scrollWidth > box.clientWidth + 2) {
+            box.scrollTo({ left: Math.max(0, a.offsetLeft - 24), behavior: 'smooth' });
+          }
+        });
       });
     }, { rootMargin: '-90px 0px -60% 0px' });
     document.querySelectorAll('.subpanel:not([hidden]) .feature').forEach(function (f) { io.observe(f); });
@@ -134,6 +142,14 @@
   lb.querySelector('.lb-close').addEventListener('click', closeLb);
   lb.addEventListener('click', function (ev) { if (ev.target === lb || ev.target.classList.contains('lb-scroll')) closeLb(); });
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !lb.hidden) closeLb(); });
+
+  /* 響應式：記錄頂部分頁列高度，讓手機的功能列與錨點不被遮住 */
+  var tabWrap = document.querySelector('.tabbar-wrap');
+  function syncTabbarH() {
+    if (tabWrap) document.documentElement.style.setProperty('--tabbar-h', tabWrap.offsetHeight + 'px');
+  }
+  syncTabbarH();
+  window.addEventListener('resize', syncTabbarH);
 
   /* Init from hash */
   function fromHash() {
