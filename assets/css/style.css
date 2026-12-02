@@ -13,8 +13,8 @@
   --card: #ffffff;
   --radius: 14px;
   --shadow: 0 1px 2px rgba(15, 61, 46, .06), 0 6px 20px rgba(15, 61, 46, .06);
-  --font: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif;
-  --serif: "Noto Serif TC", "Noto Sans TC", serif;
+  --font: "Chiron GoRound TC", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif;
+  --serif: var(--font);
 }
 
 * { box-sizing: border-box; }
@@ -26,6 +26,7 @@ body {
   background: var(--bg);
   line-height: 1.8;
   font-size: 16px;
+  font-weight: 400;
 }
 a { color: var(--green-700); }
 a:hover { color: var(--green-900); }
@@ -50,7 +51,7 @@ img { max-width: 100%; display: block; }
 .meta { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
 .meta div { background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .18); border-radius: 10px; padding: 8px 14px; backdrop-filter: blur(4px); }
 .meta dt { font-size: 12px; color: #bfe0cf; letter-spacing: .08em; }
-.meta dd { margin: 0; font-weight: 500; font-size: 15px; }
+.meta dd { margin: 0; font-weight: 400; font-size: 15px; }
 .meta a { color: #fff; }
 .hero-leaf { position: absolute; right: -30px; bottom: -40px; width: 320px; height: 320px; color: rgba(255, 255, 255, .07); }
 
@@ -59,7 +60,7 @@ img { max-width: 100%; display: block; }
 .tabbar { max-width: 1180px; margin: 0 auto; padding: 0 16px; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: thin; }
 .tabbar button {
   flex: 0 0 auto;
-  font: inherit; font-size: 15px; font-weight: 500;
+  font: inherit; font-size: 15px; font-weight: 400;
   color: var(--ink-soft);
   background: none; border: 0; cursor: pointer;
   padding: 16px 14px 14px;
@@ -95,7 +96,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 36px 24px 64px; }
 .card p { margin: 0; color: var(--ink-soft); }
 .card small { font-weight: 400; font-size: 13px; color: var(--ink-soft); margin-left: 6px; }
 .label { font-size: 13px; letter-spacing: .1em; color: var(--green-700) !important; margin: 0 0 4px !important; font-weight: 700; }
-.value { font-size: 18px; color: var(--ink) !important; font-weight: 500; }
+.value { font-size: 18px; color: var(--ink) !important; font-weight: 400; }
 
 .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
 .disclose > p { margin-bottom: 18px; }
@@ -106,7 +107,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 36px 24px 64px; }
 .gap-grid, .feat-grid, .sigei { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
 .gap { position: relative; padding-top: 28px; }
 .gap-no { position: absolute; top: -14px; left: 20px; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--green-700); color: #fff; font-weight: 700; }
-.callout { margin: 28px 0 0; padding: 22px 26px; background: var(--green-100); border-left: 5px solid var(--green-700); border-radius: 0 var(--radius) var(--radius) 0; font-size: 18px; font-weight: 500; color: var(--green-900); }
+.callout { margin: 28px 0 0; padding: 22px 26px; background: var(--green-100); border-left: 5px solid var(--green-700); border-radius: 0 var(--radius) var(--radius) 0; font-size: 18px; font-weight: 400; color: var(--green-900); }
 
 .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 16px; }
 .chips, .chips ul { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -150,7 +151,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 36px 24px 64px; }
 .cred th, .cred td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; font-size: 15px; }
 .cred tr:last-child th, .cred tr:last-child td { border-bottom: 0; }
 .cred th { width: 110px; color: var(--green-800); white-space: nowrap; }
-.cred code { font-family: ui-monospace, Consolas, monospace; background: var(--green-50); padding: 2px 8px; border-radius: 6px; word-break: break-all; }
+.cred code { font-family: var(--font); background: var(--green-50); padding: 2px 8px; border-radius: 6px; word-break: break-all; }
 .copy { margin-left: 8px; font: inherit; font-size: 12px; border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 1px 8px; cursor: pointer; color: var(--green-800); }
 .copy:hover { background: var(--green-100); }
 .copy.done { background: var(--green-700); color: #fff; border-color: var(--green-700); }
@@ -211,3 +212,16 @@ main { max-width: 1180px; margin: 0 auto; padding: 36px 24px 64px; }
   .shot-btn::after { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .panel { animation: none; } html { scroll-behavior: auto; } }
+
+/* ===== 2026-12-02 全站字型規範：昭源環方（標題 700–900／內文 400／說明文字 300） ===== */
+body, body *:not(svg):not(svg *) { font-family: var(--font); }
+h1, .sec-title, .closing p:first-child, .hao-mark { font-weight: 900; }
+h2 { font-weight: 900; }
+h3, .sub-title, .card h3, .timeline h3, .feature-text h4 { font-weight: 800; }
+h4, .card h4 { font-weight: 700; }
+.label, .gap-no, .badge, .fnum, .chips .chip-group, .timeline li::before,
+.tabbar button[aria-selected="true"], .fnav.active, .subtabs button, .tabbar .tab-no { font-weight: 700; }
+p, li, td, dd, .prose, .lead, .value, .callout, .feature-text p, .disclose-grid p, .closing p,
+.tabbar button, .fnav, .chips li, .chips .chip-group li, .copy, .cred th, .cred td, .cred code { font-weight: 400; }
+.cred th { font-weight: 700; }
+.eyebrow, .meta dt, small, .card small, .note, .zoom-hint, .footer, .footer * { font-weight: 300; }
